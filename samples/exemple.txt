@@ -1,0 +1,1 @@
+Bonjour, ceci est un fichier de test pour la compression de données. Répétons le texte pour avoir de la redondance : compression compression compression. Les algorithmes de compression exploitent les répétitions et les statistiques des données.
