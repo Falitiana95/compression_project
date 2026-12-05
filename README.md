@@ -29,12 +29,7 @@ Interface graphique Python permettant de tester plusieurs techniques de compress
 
 
 
-### Librairies utilisées
-- **Pillow** : gestion et analyse des images
-- **zstandard** : vraie compression Zstandard
-- **numpy** : calcul rapide et précis des métriques
 
----
 
 ## Notes techniques
 
